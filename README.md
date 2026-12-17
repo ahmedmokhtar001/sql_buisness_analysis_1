@@ -108,12 +108,6 @@ Classifies products by total revenue (`total_sales`) into three performance tier
 ```sql
 SELECT *
 FROM product_report;
-
-
-
-
-
-
     AVG(avg_order_value) AS avg_order_value
 FROM customer_report
 GROUP BY age_segment;
