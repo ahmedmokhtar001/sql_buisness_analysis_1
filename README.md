@@ -59,6 +59,7 @@ SELECT
     AVG(avg_order_value) AS avg_order_value
 FROM customer_report
 GROUP BY age_segment;
+https://github.com/ahmedmokhtar001/sql_buisness_analysis_1/commit/565d28e51ce9ebd0f1e04359dfec2d65f43b1ce3
 ---------- ------------------    ------------------------         ----------------------------
 
 # 📦 Product Performance Analytics Report (SQL Server)
@@ -108,6 +109,7 @@ Classifies products by total revenue (`total_sales`) into three performance tier
 ```sql
 SELECT *
 FROM product_report;
-    AVG(avg_order_value) AS avg_order_value
+ [   AVG(avg_order_value) AS avg_order_value]
+(https://github.com/ahmedmokhtar001/sql_buisness_analysis_1/blob/main/pic%20for%20product_report.png)
 FROM customer_report
 GROUP BY age_segment;
